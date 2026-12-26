@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>课堂录音助手</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">课堂录音助手</div>
+      <nav class="nav">
+        <a href="#/dashboard" data-route="dashboard">待办</a>
+        <a href="#/schedule" data-route="schedule">课程表</a>
+        <a href="#/recordings" data-route="recordings">录音</a>
+        <a href="#/settings" data-route="settings">设置</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
